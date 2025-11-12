@@ -1,0 +1,39 @@
+# Ignorar binarios, empaquetados y salidas de compilación
+*.iq
+*.prg
+bin/
+build/
+dist/
+export/
+*.apk   # si estás generando algún archivo Android asociado
+*.zip
+
+# Ignorar archivos de claves privadas o certificados
+*.der
+*.key
+*.pem
+private/
+key/
+credentials/
+*.p12
+
+# Ignorar archivos de entorno con variables sensibles
+.env
+.env.local
+.env.*.local
+
+# Ignorar IDE/editor config
+.idea/
+.vscode/
+*.iml
+
+# Ignorar logs u otro material de pruebas
+*.log
+logs/
+temp/
+tmp/
+
+# Ignorar archivos generados por el SDK u otros que no aportan al código fuente
+*.mir         # mencionado en los foros como un tipo que molesta a versionar :contentReference[oaicite:2]{index=2}
+*.dbg
+*.dmp
